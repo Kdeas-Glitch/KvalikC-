@@ -1,0 +1,14 @@
+C:\Users\HardShop\Desktop\Projects\Билеты\Kvalik_2\Kvalik_2\bin\Debug\net8.0\Kvalik_2.exe
+C:\Users\HardShop\Desktop\Projects\Билеты\Kvalik_2\Kvalik_2\bin\Debug\net8.0\Kvalik_2.deps.json
+C:\Users\HardShop\Desktop\Projects\Билеты\Kvalik_2\Kvalik_2\bin\Debug\net8.0\Kvalik_2.runtimeconfig.json
+C:\Users\HardShop\Desktop\Projects\Билеты\Kvalik_2\Kvalik_2\bin\Debug\net8.0\Kvalik_2.dll
+C:\Users\HardShop\Desktop\Projects\Билеты\Kvalik_2\Kvalik_2\bin\Debug\net8.0\Kvalik_2.pdb
+C:\Users\HardShop\Desktop\Projects\Билеты\Kvalik_2\Kvalik_2\obj\Debug\net8.0\Kvalik_2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HardShop\Desktop\Projects\Билеты\Kvalik_2\Kvalik_2\obj\Debug\net8.0\Kvalik_2.AssemblyInfoInputs.cache
+C:\Users\HardShop\Desktop\Projects\Билеты\Kvalik_2\Kvalik_2\obj\Debug\net8.0\Kvalik_2.AssemblyInfo.cs
+C:\Users\HardShop\Desktop\Projects\Билеты\Kvalik_2\Kvalik_2\obj\Debug\net8.0\Kvalik_2.csproj.CoreCompileInputs.cache
+C:\Users\HardShop\Desktop\Projects\Билеты\Kvalik_2\Kvalik_2\obj\Debug\net8.0\Kvalik_2.dll
+C:\Users\HardShop\Desktop\Projects\Билеты\Kvalik_2\Kvalik_2\obj\Debug\net8.0\refint\Kvalik_2.dll
+C:\Users\HardShop\Desktop\Projects\Билеты\Kvalik_2\Kvalik_2\obj\Debug\net8.0\Kvalik_2.pdb
+C:\Users\HardShop\Desktop\Projects\Билеты\Kvalik_2\Kvalik_2\obj\Debug\net8.0\Kvalik_2.genruntimeconfig.cache
+C:\Users\HardShop\Desktop\Projects\Билеты\Kvalik_2\Kvalik_2\obj\Debug\net8.0\ref\Kvalik_2.dll

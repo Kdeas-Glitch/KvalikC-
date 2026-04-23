@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Kvalik_2/1.0.0": {
+        "runtime": {
+          "Kvalik_2.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Kvalik_2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
